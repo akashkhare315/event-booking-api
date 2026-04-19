@@ -1,0 +1,738 @@
+{
+  "users": [
+    {
+      "id": "7ed9e561-bfdb-4911-8ea9-050e43651dda",
+      "name": "Alice Organizer",
+      "email": "org_1776578777541@test.com",
+      "passwordHash": "$2b$10$io6xaGCtr4M7y3JDvzTdL.14LzARC4qR8yA139l8j0jAEjhoXbVTW",
+      "role": "organizer",
+      "createdAt": "2026-04-19T06:06:17.697Z"
+    },
+    {
+      "id": "c7c76096-c6fb-48c2-a9f4-514a34482570",
+      "name": "Bob Customer",
+      "email": "cust_1776578777707@test.com",
+      "passwordHash": "$2b$10$pBqawnCriDhGioz61NrADeigvaQPEgQp/RivpsrI0yjv3AB0kegBW",
+      "role": "customer",
+      "createdAt": "2026-04-19T06:06:17.796Z"
+    },
+    {
+      "id": "8615ef2f-0302-4c9b-80bf-5d09cc481df2",
+      "name": "Carol",
+      "email": "carol_1776578777964@test.com",
+      "passwordHash": "$2b$10$XFw5.yStwMeP265Q9L1tPOACi98r.C7go/hYoymY.ZQAldWZqcBNO",
+      "role": "customer",
+      "createdAt": "2026-04-19T06:06:18.040Z"
+    },
+    {
+      "id": "3073b606-4811-41ee-b4cb-238cade1391e",
+      "name": "Evil Org",
+      "email": "evil_1776578778051@test.com",
+      "passwordHash": "$2b$10$5znD41J9OYFp/YZURWM1vuJLTbWS6.jdS5DAuL/Z3Inve9dxWafYW",
+      "role": "organizer",
+      "createdAt": "2026-04-19T06:06:18.133Z"
+    },
+    {
+      "id": "b17a3cbb-361d-460b-bb62-26bdc75bacbf",
+      "name": "Alice Organizer",
+      "email": "org_1776578992586@test.com",
+      "passwordHash": "$2b$10$NLgcFUH9LWGZLvpUCaise.msFyymJzIOBJSMg1EUjOFXmWS3f3P9m",
+      "role": "organizer",
+      "createdAt": "2026-04-19T06:09:52.737Z"
+    },
+    {
+      "id": "3d6e7749-3a61-4772-8d44-fac2aa4ee671",
+      "name": "Bob Customer",
+      "email": "cust_1776578992744@test.com",
+      "passwordHash": "$2b$10$nou976vHi4tfzaFzoxgV2OUHaWmAQp1sSUFsO8krFTpFMIia6uleu",
+      "role": "customer",
+      "createdAt": "2026-04-19T06:09:52.829Z"
+    },
+    {
+      "id": "10be24b4-50b6-4b7e-8c15-1faabb1323b5",
+      "name": "Carol",
+      "email": "carol_1776578992977@test.com",
+      "passwordHash": "$2b$10$P.W7p60pr6374ZDILgKPMOJcGxCTjfbGYc8gQFY5kWBOXL8QCYcPa",
+      "role": "customer",
+      "createdAt": "2026-04-19T06:09:53.052Z"
+    },
+    {
+      "id": "3bc4e97f-e900-4a10-9f05-7e5192171906",
+      "name": "Evil Org",
+      "email": "evil_1776578993062@test.com",
+      "passwordHash": "$2b$10$tTFrkmFQ8aGbTlsYLQdYTOTdfK96n653IOFTy0b1bWdmN7Eu5/zEi",
+      "role": "organizer",
+      "createdAt": "2026-04-19T06:09:53.137Z"
+    },
+    {
+      "id": "d08be0d9-2035-4505-940d-90c56cc101b9",
+      "name": "Alice Organizer",
+      "email": "org_1776580155427@test.com",
+      "passwordHash": "$2b$10$B6ltGgsL7aITFQ/wzg.APeI/T..QZR/t6k5qK7d1efHK6TP7gTLKa",
+      "role": "organizer",
+      "createdAt": "2026-04-19T06:29:15.576Z"
+    },
+    {
+      "id": "acb49b80-4d85-4874-a94f-d31795d28179",
+      "name": "Bob Customer",
+      "email": "cust_1776580155591@test.com",
+      "passwordHash": "$2b$10$it3vRCMxyLXgoo/PGHuYNOsSmrpgFsXjcDiWoMhylP9DQycbhfGZW",
+      "role": "customer",
+      "createdAt": "2026-04-19T06:29:15.677Z"
+    },
+    {
+      "id": "53332c65-93f9-4e10-af8a-7d32a43adfdf",
+      "name": "Carol",
+      "email": "carol_1776580155812@test.com",
+      "passwordHash": "$2b$10$xdhInq.bmBslLD1P1SIyqe8SRKhknMitzvvpzBRipz0BtVIUqs7NG",
+      "role": "customer",
+      "createdAt": "2026-04-19T06:29:15.887Z"
+    },
+    {
+      "id": "b505a3fe-1ef3-4067-b4cf-aba7071e6605",
+      "name": "Evil Org",
+      "email": "evil_1776580155898@test.com",
+      "passwordHash": "$2b$10$9B1Gm1xqJynwWchoJwck7eQECj0LGxECPn/8NL.l4bhHUK6UO.lnS",
+      "role": "organizer",
+      "createdAt": "2026-04-19T06:29:15.980Z"
+    },
+    {
+      "id": "1d20517a-b36f-4110-b67e-83fa5fa11bc9",
+      "name": "Alice Organizer",
+      "email": "org_1776580162057@test.com",
+      "passwordHash": "$2b$10$jjDi9pQmJmgFmQH57E1csuvxZD2TdiXdzl.ADeaLz0DakP3szDBg2",
+      "role": "organizer",
+      "createdAt": "2026-04-19T06:29:22.169Z"
+    },
+    {
+      "id": "dc3c7661-0619-4593-b0a7-3703e6cb9db3",
+      "name": "Bob Customer",
+      "email": "cust_1776580162175@test.com",
+      "passwordHash": "$2b$10$SWozfQkrxPKYyqutcrB.qOoA1iWUcQiFuJXb4tXyog1ju8I3tO8RG",
+      "role": "customer",
+      "createdAt": "2026-04-19T06:29:22.279Z"
+    },
+    {
+      "id": "e0cde181-c32d-4c72-ba46-d4f8155ba9a7",
+      "name": "Carol",
+      "email": "carol_1776580162422@test.com",
+      "passwordHash": "$2b$10$IQdaMlI8iNGNAfu9KAXVVe4LGKaPPnalfkk1imoqZ23x7GPk1/8ie",
+      "role": "customer",
+      "createdAt": "2026-04-19T06:29:22.507Z"
+    },
+    {
+      "id": "8b55d5df-7c5b-464d-9596-670775efabd9",
+      "name": "Evil Org",
+      "email": "evil_1776580162519@test.com",
+      "passwordHash": "$2b$10$IEUhOJFNBuql04ExXGug3./IOOyuz5krge2qfnnwbDRrW2kTw4KLm",
+      "role": "organizer",
+      "createdAt": "2026-04-19T06:29:22.622Z"
+    },
+    {
+      "id": "68f47a46-cbfe-4d0a-b786-dffaacce36b4",
+      "name": "Alice Organizer",
+      "email": "org_1776580875403@test.com",
+      "passwordHash": "$2b$10$8ftpTKUXyAHpu0ytIF6HHuNBz7RXUS9FHw7rqfVTW5/vuV0grPcni",
+      "role": "organizer",
+      "createdAt": "2026-04-19T06:41:15.574Z"
+    },
+    {
+      "id": "bb9a23f0-1add-43c9-9208-21e67ba4c7b4",
+      "name": "Bob Customer",
+      "email": "cust_1776580875593@test.com",
+      "passwordHash": "$2b$10$oxBY3UO4GGmMf7ap64bf1.haHlaHKZQI2x6yd/e1DinvthKOZlTze",
+      "role": "customer",
+      "createdAt": "2026-04-19T06:41:15.674Z"
+    },
+    {
+      "id": "99c3c708-8fe5-4721-adfb-10574abd2c22",
+      "name": "Carol",
+      "email": "carol_1776580875826@test.com",
+      "passwordHash": "$2b$10$yV6wWDd8HFWcqZ3QTihUJeRifkwFBT4loR.SH0VTX4Eqr9bHNwx2i",
+      "role": "customer",
+      "createdAt": "2026-04-19T06:41:15.911Z"
+    },
+    {
+      "id": "7c94a3c8-2cd4-497e-a115-2bab001646aa",
+      "name": "Evil Org",
+      "email": "evil_1776580875922@test.com",
+      "passwordHash": "$2b$10$w7BwUZmAGWaEXXqRvcvLqeEiRghtQOJL4cbQZmbY0eY5b/p.z7Nuu",
+      "role": "organizer",
+      "createdAt": "2026-04-19T06:41:16.006Z"
+    },
+    {
+      "id": "demo-user-1",
+      "name": "Demo Video User",
+      "email": "video.demo@example.com",
+      "passwordHash": "fake",
+      "role": "customer"
+    },
+    {
+      "id": "0b28331f-37c9-41d5-b030-812916984826",
+      "name": "Alice Organizer",
+      "email": "alice1776582500493@test.com",
+      "passwordHash": "$2b$10$B.Awls.Jj2zgTReFeIz/6eyssE03HbRa4jYkqEyKRUwy3kWgCs.W2",
+      "role": "organizer",
+      "createdAt": "2026-04-19T07:08:20.853Z"
+    },
+    {
+      "id": "26070fec-f487-42af-ae57-ff70f3fd9f39",
+      "name": "O",
+      "email": "o1776582653859@t.com",
+      "passwordHash": "$2b$10$KoEv97mEiZAfK0TxQgqcjuhjnxKKGolaHmOEZ5F8Y6Ed3uQgUozFW",
+      "role": "organizer",
+      "createdAt": "2026-04-19T07:10:54.048Z"
+    },
+    {
+      "id": "8f602fe2-6962-4f76-ac23-c5644642a166",
+      "name": "C",
+      "email": "c1776582654069@t.com",
+      "passwordHash": "$2b$10$/jPxo6QJLEzFaZNgrqo6HOcQXZLJAU/Vk3QsJGW8Y.uMcaqPcIf6.",
+      "role": "customer",
+      "createdAt": "2026-04-19T07:10:54.168Z"
+    },
+    {
+      "id": "e75c939d-c80f-4d31-a76c-f0471d693575",
+      "name": "Alice Organizer",
+      "email": "org_1776582694934@test.com",
+      "passwordHash": "$2b$10$S7WkjEyYONmnEuElkiGGt.JxztEb5e29j6krXTFtHIA.aO445KAcC",
+      "role": "organizer",
+      "createdAt": "2026-04-19T07:11:35.037Z"
+    },
+    {
+      "id": "772ab1e7-b5cf-4c7b-adbd-2d256d4b7419",
+      "name": "Bob Customer",
+      "email": "cust_1776582695042@test.com",
+      "passwordHash": "$2b$10$tRKYDXRLsFL7r6X6LftPgOJ29voQ4hROuPnvL9ZWNmMapUgGvwxnu",
+      "role": "customer",
+      "createdAt": "2026-04-19T07:11:35.119Z"
+    },
+    {
+      "id": "6d9ea4ac-b731-4bff-b70b-b5e8a481d5a7",
+      "name": "Carol",
+      "email": "carol_1776582695273@test.com",
+      "passwordHash": "$2b$10$mY0nh3uM5WAuuTXrWYOfCu1f3zOG5DsBdwkoZkDf7UGQaMfmDxzHi",
+      "role": "customer",
+      "createdAt": "2026-04-19T07:11:35.362Z"
+    },
+    {
+      "id": "0831a881-5b5d-445d-b66f-77fe47a391b1",
+      "name": "Evil Org",
+      "email": "evil_1776582695374@test.com",
+      "passwordHash": "$2b$10$KfhN8PL09sz7hITc0rMKs..4rcYorIOna5y9vwFscsFLJX8siqKbe",
+      "role": "organizer",
+      "createdAt": "2026-04-19T07:11:35.459Z"
+    },
+    {
+      "id": "b7148138-924c-42a8-8b6d-b1e6980ce9cc",
+      "name": "Alice Organizer",
+      "email": "alice1776582695571@test.com",
+      "passwordHash": "$2b$10$uT2WifRDA632VB8ef5WueuTF6eVql8evfPMlIIMpTtXDfBLQR5RX2",
+      "role": "organizer",
+      "createdAt": "2026-04-19T07:11:35.705Z"
+    },
+    {
+      "id": "2af45212-c56e-4193-8d27-c3dc9991df2c",
+      "name": "Bob",
+      "email": "bob1776582695782@test.com",
+      "passwordHash": "$2b$10$iE7vCF1EJmIy21xKiHNxAemeuVbnDfCztDyrqvfV5Ox5sK4046P9O",
+      "role": "organizer",
+      "createdAt": "2026-04-19T07:11:35.929Z"
+    },
+    {
+      "id": "56e5e455-97f3-425a-aac5-889dd4138cc7",
+      "name": "O",
+      "email": "o1776582696090@t.com",
+      "passwordHash": "$2b$10$MD.k6OgEudNRQQuJ9Rhub.lKzKPynoULrVt5Tb1MFKifRMhSBoBw6",
+      "role": "organizer",
+      "createdAt": "2026-04-19T07:11:36.225Z"
+    },
+    {
+      "id": "b2f53d80-4778-45d2-918b-a99787cd0195",
+      "name": "C",
+      "email": "c1776582696239@t.com",
+      "passwordHash": "$2b$10$eZKxEI2jn2Es.c2D/TpBrelClj41KDMoXCHk5m2wupR/g6vkUwTwG",
+      "role": "customer",
+      "createdAt": "2026-04-19T07:11:36.319Z"
+    },
+    {
+      "id": "demo-user-1",
+      "name": "Demo Video User",
+      "email": "video.demo@example.com",
+      "passwordHash": "fake",
+      "role": "customer"
+    },
+    {
+      "id": "demo-user-1",
+      "name": "Demo Video User",
+      "email": "video.demo@example.com",
+      "passwordHash": "fake",
+      "role": "customer"
+    }
+  ],
+  "events": [
+    {
+      "id": "6e5e07fc-864a-492b-833b-b5bb355e47d6",
+      "title": "TechConf 2025",
+      "description": "A premier tech conference",
+      "date": "2025-11-20T10:00:00Z",
+      "venue": "New Venue, Mumbai",
+      "totalTickets": 50,
+      "ticketPrice": 499,
+      "status": "published",
+      "organizerId": "7ed9e561-bfdb-4911-8ea9-050e43651dda",
+      "createdAt": "2026-04-19T06:06:17.923Z",
+      "updatedAt": "2026-04-19T06:06:18.049Z"
+    },
+    {
+      "id": "5d70b4ef-a6e0-40ad-98b7-26d1d214a8c1",
+      "title": "Secret",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Cave",
+      "totalTickets": 10,
+      "ticketPrice": 0,
+      "status": "draft",
+      "organizerId": "7ed9e561-bfdb-4911-8ea9-050e43651dda",
+      "createdAt": "2026-04-19T06:06:17.938Z",
+      "updatedAt": "2026-04-19T06:06:17.938Z"
+    },
+    {
+      "id": "ae09296c-8cfc-49bc-96bd-b41fa1a45c07",
+      "title": "Small Gig",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Garage",
+      "totalTickets": 2,
+      "ticketPrice": 100,
+      "status": "cancelled",
+      "organizerId": "7ed9e561-bfdb-4911-8ea9-050e43651dda",
+      "createdAt": "2026-04-19T06:06:17.963Z",
+      "updatedAt": "2026-04-19T06:06:18.150Z"
+    },
+    {
+      "id": "6c836930-c41a-470c-a3ec-625c53d54dc8",
+      "title": "TechConf 2025",
+      "description": "A premier tech conference",
+      "date": "2025-11-20T10:00:00Z",
+      "venue": "New Venue, Mumbai",
+      "totalTickets": 50,
+      "ticketPrice": 499,
+      "status": "published",
+      "organizerId": "b17a3cbb-361d-460b-bb62-26bdc75bacbf",
+      "createdAt": "2026-04-19T06:09:52.933Z",
+      "updatedAt": "2026-04-19T06:09:53.061Z"
+    },
+    {
+      "id": "cd3524e5-1a7b-4707-9f6e-0ca183663c1b",
+      "title": "Secret",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Cave",
+      "totalTickets": 10,
+      "ticketPrice": 0,
+      "status": "draft",
+      "organizerId": "b17a3cbb-361d-460b-bb62-26bdc75bacbf",
+      "createdAt": "2026-04-19T06:09:52.951Z",
+      "updatedAt": "2026-04-19T06:09:52.951Z"
+    },
+    {
+      "id": "bc856060-b0af-4d95-a59f-236cee1434fd",
+      "title": "Small Gig",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Garage",
+      "totalTickets": 2,
+      "ticketPrice": 100,
+      "status": "cancelled",
+      "organizerId": "b17a3cbb-361d-460b-bb62-26bdc75bacbf",
+      "createdAt": "2026-04-19T06:09:52.977Z",
+      "updatedAt": "2026-04-19T06:09:53.159Z"
+    },
+    {
+      "id": "ef373b2a-074c-4f2d-955e-1b3ca4a956c0",
+      "title": "TechConf 2025",
+      "description": "A premier tech conference",
+      "date": "2025-11-20T10:00:00Z",
+      "venue": "New Venue, Mumbai",
+      "totalTickets": 50,
+      "ticketPrice": 499,
+      "status": "published",
+      "organizerId": "d08be0d9-2035-4505-940d-90c56cc101b9",
+      "createdAt": "2026-04-19T06:29:15.782Z",
+      "updatedAt": "2026-04-19T06:29:15.896Z"
+    },
+    {
+      "id": "6a758b0e-62ba-44ed-9bdd-365c08d79804",
+      "title": "Secret",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Cave",
+      "totalTickets": 10,
+      "ticketPrice": 0,
+      "status": "draft",
+      "organizerId": "d08be0d9-2035-4505-940d-90c56cc101b9",
+      "createdAt": "2026-04-19T06:29:15.795Z",
+      "updatedAt": "2026-04-19T06:29:15.795Z"
+    },
+    {
+      "id": "25439ff0-8cb2-4980-918b-cbecf8523d25",
+      "title": "Small Gig",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Garage",
+      "totalTickets": 2,
+      "ticketPrice": 100,
+      "status": "cancelled",
+      "organizerId": "d08be0d9-2035-4505-940d-90c56cc101b9",
+      "createdAt": "2026-04-19T06:29:15.810Z",
+      "updatedAt": "2026-04-19T06:29:16.000Z"
+    },
+    {
+      "id": "50643be0-ea62-4e5f-a2c4-4a21e4194849",
+      "title": "TechConf 2025",
+      "description": "A premier tech conference",
+      "date": "2025-11-20T10:00:00Z",
+      "venue": "New Venue, Mumbai",
+      "totalTickets": 50,
+      "ticketPrice": 499,
+      "status": "published",
+      "organizerId": "1d20517a-b36f-4110-b67e-83fa5fa11bc9",
+      "createdAt": "2026-04-19T06:29:22.387Z",
+      "updatedAt": "2026-04-19T06:29:22.517Z"
+    },
+    {
+      "id": "151f2013-a94a-4c46-aca0-62889523946c",
+      "title": "Secret",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Cave",
+      "totalTickets": 10,
+      "ticketPrice": 0,
+      "status": "draft",
+      "organizerId": "1d20517a-b36f-4110-b67e-83fa5fa11bc9",
+      "createdAt": "2026-04-19T06:29:22.399Z",
+      "updatedAt": "2026-04-19T06:29:22.399Z"
+    },
+    {
+      "id": "87824807-d3e9-4f59-a654-99d574dd31dc",
+      "title": "Small Gig",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Garage",
+      "totalTickets": 2,
+      "ticketPrice": 100,
+      "status": "cancelled",
+      "organizerId": "1d20517a-b36f-4110-b67e-83fa5fa11bc9",
+      "createdAt": "2026-04-19T06:29:22.420Z",
+      "updatedAt": "2026-04-19T06:29:22.647Z"
+    },
+    {
+      "id": "ac3f80dc-64b4-430b-a06d-40d4d010ee46",
+      "title": "TechConf 2025",
+      "description": "A premier tech conference",
+      "date": "2025-11-20T10:00:00Z",
+      "venue": "New Venue, Mumbai",
+      "totalTickets": 50,
+      "ticketPrice": 499,
+      "status": "published",
+      "organizerId": "68f47a46-cbfe-4d0a-b786-dffaacce36b4",
+      "createdAt": "2026-04-19T06:41:15.781Z",
+      "updatedAt": "2026-04-19T06:41:15.921Z"
+    },
+    {
+      "id": "3c17a906-0c4a-4a67-86a1-21ee13826e89",
+      "title": "Secret",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Cave",
+      "totalTickets": 10,
+      "ticketPrice": 0,
+      "status": "draft",
+      "organizerId": "68f47a46-cbfe-4d0a-b786-dffaacce36b4",
+      "createdAt": "2026-04-19T06:41:15.796Z",
+      "updatedAt": "2026-04-19T06:41:15.796Z"
+    },
+    {
+      "id": "204de5e2-aadc-4ef7-a018-970325886dfb",
+      "title": "Small Gig",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Garage",
+      "totalTickets": 2,
+      "ticketPrice": 100,
+      "status": "cancelled",
+      "organizerId": "68f47a46-cbfe-4d0a-b786-dffaacce36b4",
+      "createdAt": "2026-04-19T06:41:15.825Z",
+      "updatedAt": "2026-04-19T06:41:16.030Z"
+    },
+    {
+      "id": "demo-event-1",
+      "title": "Awesome Live Demo Event",
+      "date": "2025-12-01",
+      "venue": "Main Stage",
+      "totalTickets": 100,
+      "ticketPrice": 50,
+      "status": "published"
+    },
+    {
+      "id": "53b5710a-fffd-4de2-aeb6-8424932148a5",
+      "title": "Bookable Event",
+      "description": "",
+      "date": "2025",
+      "venue": "V",
+      "totalTickets": 10,
+      "ticketPrice": 50,
+      "status": "published",
+      "organizerId": "26070fec-f487-42af-ae57-ff70f3fd9f39",
+      "createdAt": "2026-04-19T07:10:54.067Z",
+      "updatedAt": "2026-04-19T07:10:54.067Z"
+    },
+    {
+      "id": "db5ef384-4ad8-4a06-93cc-13cf0717b756",
+      "title": "TechConf 2025",
+      "description": "A premier tech conference",
+      "date": "2025-11-20T10:00:00Z",
+      "venue": "New Venue, Mumbai",
+      "totalTickets": 50,
+      "ticketPrice": 499,
+      "status": "published",
+      "organizerId": "e75c939d-c80f-4d31-a76c-f0471d693575",
+      "createdAt": "2026-04-19T07:11:35.224Z",
+      "updatedAt": "2026-04-19T07:11:35.372Z"
+    },
+    {
+      "id": "25e618a4-547f-4202-bf9e-d9d057a51f0d",
+      "title": "Secret",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Cave",
+      "totalTickets": 10,
+      "ticketPrice": 0,
+      "status": "draft",
+      "organizerId": "e75c939d-c80f-4d31-a76c-f0471d693575",
+      "createdAt": "2026-04-19T07:11:35.240Z",
+      "updatedAt": "2026-04-19T07:11:35.240Z"
+    },
+    {
+      "id": "83bf6a32-3005-4889-b29b-69ec239ab26f",
+      "title": "Small Gig",
+      "description": "",
+      "date": "2025-12-01",
+      "venue": "Garage",
+      "totalTickets": 2,
+      "ticketPrice": 100,
+      "status": "cancelled",
+      "organizerId": "e75c939d-c80f-4d31-a76c-f0471d693575",
+      "createdAt": "2026-04-19T07:11:35.271Z",
+      "updatedAt": "2026-04-19T07:11:35.479Z"
+    },
+    {
+      "id": "0f59b97d-a40b-4f31-be81-e1699ba8e066",
+      "title": "Awesome Live Concert",
+      "description": "",
+      "date": "2025-10-10",
+      "venue": "Main Stadium",
+      "totalTickets": 500,
+      "ticketPrice": 99,
+      "status": "published",
+      "organizerId": "2af45212-c56e-4193-8d27-c3dc9991df2c",
+      "createdAt": "2026-04-19T07:11:35.945Z",
+      "updatedAt": "2026-04-19T07:11:35.945Z"
+    },
+    {
+      "id": "f68840c9-b0fc-4d92-ab1c-2766945d6fce",
+      "title": "Bookable Event",
+      "description": "",
+      "date": "2025",
+      "venue": "V",
+      "totalTickets": 10,
+      "ticketPrice": 50,
+      "status": "published",
+      "organizerId": "56e5e455-97f3-425a-aac5-889dd4138cc7",
+      "createdAt": "2026-04-19T07:11:36.238Z",
+      "updatedAt": "2026-04-19T07:11:36.238Z"
+    },
+    {
+      "id": "demo-event-1",
+      "title": "Awesome Live Demo Event",
+      "date": "2025-12-01",
+      "venue": "Main Stage",
+      "totalTickets": 100,
+      "ticketPrice": 50,
+      "status": "published"
+    },
+    {
+      "id": "demo-event-1",
+      "title": "Awesome Live Demo Event",
+      "date": "2025-12-01",
+      "venue": "Main Stage",
+      "totalTickets": 100,
+      "ticketPrice": 50,
+      "status": "published"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "3d007a96-0abd-4742-830a-a19ae32be700",
+      "eventId": "6e5e07fc-864a-492b-833b-b5bb355e47d6",
+      "customerId": "c7c76096-c6fb-48c2-a9f4-514a34482570",
+      "ticketsBooked": 3,
+      "totalAmount": 1497,
+      "status": "cancelled",
+      "createdAt": "2026-04-19T06:06:17.956Z",
+      "updatedAt": "2026-04-19T06:06:18.144Z"
+    },
+    {
+      "id": "1b89adbb-2b42-4e4f-9780-6ffae2b78f87",
+      "eventId": "ae09296c-8cfc-49bc-96bd-b41fa1a45c07",
+      "customerId": "8615ef2f-0302-4c9b-80bf-5d09cc481df2",
+      "ticketsBooked": 2,
+      "totalAmount": 200,
+      "status": "confirmed",
+      "createdAt": "2026-04-19T06:06:18.044Z",
+      "updatedAt": "2026-04-19T06:06:18.044Z"
+    },
+    {
+      "id": "10ac9236-7855-41aa-9903-aaaf52d46ff3",
+      "eventId": "6c836930-c41a-470c-a3ec-625c53d54dc8",
+      "customerId": "3d6e7749-3a61-4772-8d44-fac2aa4ee671",
+      "ticketsBooked": 3,
+      "totalAmount": 1497,
+      "status": "cancelled",
+      "createdAt": "2026-04-19T06:09:52.966Z",
+      "updatedAt": "2026-04-19T06:09:53.149Z"
+    },
+    {
+      "id": "294325c7-f9ab-4fb6-b36e-9792bb735400",
+      "eventId": "bc856060-b0af-4d95-a59f-236cee1434fd",
+      "customerId": "10be24b4-50b6-4b7e-8c15-1faabb1323b5",
+      "ticketsBooked": 2,
+      "totalAmount": 200,
+      "status": "confirmed",
+      "createdAt": "2026-04-19T06:09:53.056Z",
+      "updatedAt": "2026-04-19T06:09:53.056Z"
+    },
+    {
+      "id": "d1d8c3ef-8a29-488e-826c-4e8424e83bfb",
+      "eventId": "ef373b2a-074c-4f2d-955e-1b3ca4a956c0",
+      "customerId": "acb49b80-4d85-4874-a94f-d31795d28179",
+      "ticketsBooked": 3,
+      "totalAmount": 1497,
+      "status": "cancelled",
+      "createdAt": "2026-04-19T06:29:15.803Z",
+      "updatedAt": "2026-04-19T06:29:15.992Z"
+    },
+    {
+      "id": "5cc5b2c3-4ef8-49b0-b12c-658e2241c955",
+      "eventId": "25439ff0-8cb2-4980-918b-cbecf8523d25",
+      "customerId": "53332c65-93f9-4e10-af8a-7d32a43adfdf",
+      "ticketsBooked": 2,
+      "totalAmount": 200,
+      "status": "confirmed",
+      "createdAt": "2026-04-19T06:29:15.891Z",
+      "updatedAt": "2026-04-19T06:29:15.891Z"
+    },
+    {
+      "id": "02b9a6e1-3103-4ae7-990f-99ff200905c8",
+      "eventId": "50643be0-ea62-4e5f-a2c4-4a21e4194849",
+      "customerId": "dc3c7661-0619-4593-b0a7-3703e6cb9db3",
+      "ticketsBooked": 3,
+      "totalAmount": 1497,
+      "status": "cancelled",
+      "createdAt": "2026-04-19T06:29:22.411Z",
+      "updatedAt": "2026-04-19T06:29:22.639Z"
+    },
+    {
+      "id": "66e22312-f77e-4bd6-a2b5-f492f0cd0905",
+      "eventId": "87824807-d3e9-4f59-a654-99d574dd31dc",
+      "customerId": "e0cde181-c32d-4c72-ba46-d4f8155ba9a7",
+      "ticketsBooked": 2,
+      "totalAmount": 200,
+      "status": "confirmed",
+      "createdAt": "2026-04-19T06:29:22.511Z",
+      "updatedAt": "2026-04-19T06:29:22.511Z"
+    },
+    {
+      "id": "c664cdf2-be73-4858-a6f5-905c967816c8",
+      "eventId": "ac3f80dc-64b4-430b-a06d-40d4d010ee46",
+      "customerId": "bb9a23f0-1add-43c9-9208-21e67ba4c7b4",
+      "ticketsBooked": 3,
+      "totalAmount": 1497,
+      "status": "cancelled",
+      "createdAt": "2026-04-19T06:41:15.813Z",
+      "updatedAt": "2026-04-19T06:41:16.021Z"
+    },
+    {
+      "id": "1c4dda4e-87a0-451e-bfe7-6f30f5552720",
+      "eventId": "204de5e2-aadc-4ef7-a018-970325886dfb",
+      "customerId": "99c3c708-8fe5-4721-adfb-10574abd2c22",
+      "ticketsBooked": 2,
+      "totalAmount": 200,
+      "status": "confirmed",
+      "createdAt": "2026-04-19T06:41:15.915Z",
+      "updatedAt": "2026-04-19T06:41:15.915Z"
+    },
+    {
+      "id": "demo-booking-1",
+      "eventId": "demo-event-1",
+      "customerId": "demo-user-1",
+      "ticketsBooked": 2,
+      "status": "confirmed"
+    },
+    {
+      "id": "12390a53-9481-4341-b37c-ac6421b2fb79",
+      "eventId": "53b5710a-fffd-4de2-aeb6-8424932148a5",
+      "customerId": "8f602fe2-6962-4f76-ac23-c5644642a166",
+      "ticketsBooked": 2,
+      "totalAmount": 100,
+      "status": "confirmed",
+      "createdAt": "2026-04-19T07:10:54.175Z",
+      "updatedAt": "2026-04-19T07:10:54.175Z"
+    },
+    {
+      "id": "59ce1118-7d50-4cd8-a7d0-edd09945d912",
+      "eventId": "db5ef384-4ad8-4a06-93cc-13cf0717b756",
+      "customerId": "772ab1e7-b5cf-4c7b-adbd-2d256d4b7419",
+      "ticketsBooked": 3,
+      "totalAmount": 1497,
+      "status": "cancelled",
+      "createdAt": "2026-04-19T07:11:35.258Z",
+      "updatedAt": "2026-04-19T07:11:35.472Z"
+    },
+    {
+      "id": "b76b4716-f0a5-4a99-b9ef-cb0e4096879b",
+      "eventId": "83bf6a32-3005-4889-b29b-69ec239ab26f",
+      "customerId": "6d9ea4ac-b731-4bff-b70b-b5e8a481d5a7",
+      "ticketsBooked": 2,
+      "totalAmount": 200,
+      "status": "confirmed",
+      "createdAt": "2026-04-19T07:11:35.366Z",
+      "updatedAt": "2026-04-19T07:11:35.366Z"
+    },
+    {
+      "id": "08a2ab35-c265-4376-bc8d-76d3f72a75f5",
+      "eventId": "f68840c9-b0fc-4d92-ab1c-2766945d6fce",
+      "customerId": "b2f53d80-4778-45d2-918b-a99787cd0195",
+      "ticketsBooked": 2,
+      "totalAmount": 100,
+      "status": "confirmed",
+      "createdAt": "2026-04-19T07:11:36.326Z",
+      "updatedAt": "2026-04-19T07:11:36.326Z"
+    },
+    {
+      "id": "demo-booking-1",
+      "eventId": "demo-event-1",
+      "customerId": "demo-user-1",
+      "ticketsBooked": 2,
+      "status": "confirmed"
+    },
+    {
+      "id": "demo-booking-1",
+      "eventId": "demo-event-1",
+      "customerId": "demo-user-1",
+      "ticketsBooked": 2,
+      "status": "confirmed"
+    }
+  ]
+}

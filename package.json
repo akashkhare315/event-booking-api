@@ -1,0 +1,19 @@
+{
+  "name": "cactro",
+  "version": "1.0.0",
+  "description": "A production-ready REST API for event booking with role-based access control and background job processing.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node api.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "uuid": "^13.0.0"
+  }
+}
